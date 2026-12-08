@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá! Eu sou Willian Fernando de Souza Silva👋
 
-<!--
-**WillianFernando0504/WillianFernando0504** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Mobile Android em formação pelo **SENAI** (Curso de Desenvolvimento Mobile em Android — 800h) 🚀
 
-Here are some ideas to get you started:
+Sou jovem aprendiz apaixonado por tecnologia, automação e criação de soluções que conectam software ao mundo físico. Ao longo da minha formação, desenvolvi projetos práticos voltados para lógica de programação, interfaces móveis nativas e sistemas ciberfísicos da **Indústria 4.0**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologias e Competências
+* **Mobile Nativo:** Android Studio, Kotlin, Java e layouts em XML
+* **Prototipagem Rápida:** MIT App Inventor (comunicação Bluetooth/Wi-Fi)
+* **Nuvem & Banco de Dados:** Google Firebase (Realtime Database)
+* **IoT & Hardware:** Integração Web/Mobile com microcontroladores (Arduino) via Web Serial API
+
+### 📂 Projetos em Destaque
+* **Entregador Inteligente de Guarda-Chuva (Indústria 4.0 + Firebase):** Sistema completo de automação e telemetria em tempo real integrando App Android nativo, nuvem Firebase, Gateway Web e Arduino Uno.
+* **Navegação Entre Telas (Android Nativo):** Aplicação multi-telas focada em arquitetura de Activities, Intents e passagem de dados.
+* **Controle Remoto Mobile:** Protótipo de acionamento remoto via dispositivos móveis.
